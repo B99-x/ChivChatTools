@@ -30,7 +30,7 @@ for you. It never touches the game files or memory, so there's nothing for anti-
 
 ## Download
 
-Get **ChivChatTools-2.0.0.zip** from [Releases](../../releases/latest). Right-click it > Properties > tick **Unblock**,
+Get **ChivChatTools-2.0.1.zip** from [Releases](../../releases/latest). Right-click it > Properties > tick **Unblock**,
 then extract it and run `ChivChatTools.exe`. `READ ME FIRST.txt` inside walks you through the one-time setup.
 
 Windows may say "Windows protected your PC". Click **More info**, then **Run anyway**.
